@@ -4,9 +4,6 @@ EduTrackPlus is a **full‑stack educational platform** designed to manage **att
 
 This project was developed as part of a **NoSQL / Web Engineering academic project**.
 
-**Link :** [https://github.com/ElhaddajAya/projet-nosql-eduTrackPlus.git
-](https://github.com/ElhaddajAya/projet-nosql-eduTrackPlus.git)
-
 ---
 
 ## 🚀 Main Features
